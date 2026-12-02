@@ -1,0 +1,13 @@
+:root {
+    --color-brand-primary: #FDEFDE;
+    --color-brand-secondary: #431304;
+
+    --font-size-h1: 76px;
+    --font-size-h2: 64px;
+    --font-size-h3: 35px;
+    --font-size-h4: 30px;
+    --font-size-h5: 22px;
+    --font-size-body: 20px;
+    --font-size-button: 18px;
+    --font-size-caption: 18px;
+}
