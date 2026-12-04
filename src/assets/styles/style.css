@@ -1,6 +1,7 @@
 @import url("./variables.css");
 @import url("./reset.css");
 
+/* ---------- Header ---------- */
 
 header {
     background-color: var(--color-brand-secondary);
@@ -11,9 +12,16 @@ header {
     
 }
 
+.logo{
+    padding: 31px 50px 21px 73px;
+}
+
 .header-nav-list {
     font-size: var(--font-size-h5);
     color: var(--color-brand-primary);
+    display: flex;
+    gap: 76px;
+    list-style: none;
 }
 
 .header-nav-btn{
@@ -25,3 +33,11 @@ header {
     cursor: pointer;
     font-size: var(--font-size-button);
 }
+
+.line {
+    width: 67px;
+    height: 2px;
+    background-color: var(--color-brand-primary);
+}
+
+/* ---------- Hero ---------- */
