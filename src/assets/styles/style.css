@@ -9,7 +9,6 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 5px 40px;
-    
 }
 
 .logo{
@@ -18,6 +17,7 @@ header {
 
 .header-nav-list {
     font-size: var(--font-size-h5);
+    font-family: var(--font-title);
     color: var(--color-brand-primary);
     display: flex;
     gap: 76px;
@@ -27,6 +27,7 @@ header {
 .header-nav-btn{
     background-color: var(--color-brand-primary);
     color: var(--color-brand-secondary);
+    font-family: var(--font-body);
     border: none;
     padding: 14px 39px 14px 39px;
     border-radius: 30px;
@@ -38,7 +39,7 @@ header {
 }
 
 
-/* ---------- Hero ---------- */
+/* ---------- Main ---------- */
 
 main {
     height: 95vh;
@@ -54,6 +55,7 @@ main {
 
 main div h1 {
     color: var(--color-brand-secondary);
+    font-family: var(--font-title);
     width: 800px;
     font-size: var(--font-size-h1);
     padding: 18px;
@@ -63,8 +65,13 @@ main div h1 span {
     opacity: 69%;
 }
 
+main div h1 span span{
+font-style: italic;
+}
+
 main div p {
     color: var(--color-brand-secondary);
+    font-family: var(--font-title);
     width: 480px;
     font-size: var(--font-size-body);
     padding: 0px 0px 55px 0px;
@@ -80,8 +87,11 @@ main div nav {
     border-radius: 30px;
     font-weight: 700;
     background-color: var(--color-brand-secondary);
+    font-family: var(--font-body);
+    font-size: var(--font-size-h5);
     color: var(--color-brand-primary);
     border: none;
+    cursor: pointer;
 }
 
 .line {
@@ -92,6 +102,8 @@ main div nav {
 
 .section-flavors{
     color: var(--color-brand-secondary);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h5);
     display: flex;
     align-items: center;
     padding: 14px;
@@ -105,6 +117,7 @@ main div nav {
 }
 
 .menu h1{
+    font-family: var(--font-title);
     color: var(--color-brand-primary);
      width: 800px;
     font-size: var(--font-size-h2);
@@ -112,7 +125,8 @@ main div nav {
 }
 
 .menu h1 span{
-    font-family: var();
+    font-style: italic;
+    opacity: 70%;
 }
 
 .menu p{
@@ -137,6 +151,11 @@ main div nav {
 }
 
 .btn-menu{
+    color: var(--color-brand-secondary);
     background-color: var(--color-brand-primary);
-    padding: 15px;
+    border: none;
+    padding: 15.5px 44px 15.5px 44px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: var(--font-size-button);
 }
