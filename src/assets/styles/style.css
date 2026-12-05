@@ -8,12 +8,12 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 40px;
+    padding: 5px 40px;
     
 }
 
 .logo{
-    padding: 31px 50px 21px 73px;
+    padding: 20px 50px 20px 73px;
 }
 
 .header-nav-list {
@@ -28,16 +28,115 @@ header {
     background-color: var(--color-brand-primary);
     color: var(--color-brand-secondary);
     border: none;
-    padding: 15.5px 39px 15.5px 73px;
+    padding: 14px 39px 14px 39px;
     border-radius: 30px;
     cursor: pointer;
     font-size: var(--font-size-button);
 }
+.header-nav-btn img{
+    margin-right: 10px;
+}
+
+
+/* ---------- Hero ---------- */
+
+main {
+    height: 95vh;
+    color: var(--color-brand-primary);
+    background-image: url(../images/background.svg);
+    background-repeat: no-repeat;
+    background-color: var(--color-brand-secondary);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding-inline: 73px;
+}
+
+main div h1 {
+    color: var(--color-brand-secondary);
+    width: 800px;
+    font-size: var(--font-size-h1);
+    padding: 18px;
+}
+
+main div h1 span {
+    opacity: 69%;
+}
+
+main div p {
+    color: var(--color-brand-secondary);
+    width: 480px;
+    font-size: var(--font-size-body);
+    padding: 0px 0px 55px 0px;
+} 
+
+main div nav {
+    display: flex;
+    gap: 100px;
+}
+
+.btn-primary{
+    padding: 20px 40px 20px 40px;
+    border-radius: 30px;
+    font-weight: 700;
+    background-color: var(--color-brand-secondary);
+    color: var(--color-brand-primary);
+    border: none;
+}
 
 .line {
-    width: 67px;
-    height: 2px;
+    width: 65px;
+    height: 3px;
+    background-color: var(--color-brand-secondary);
+}
+
+.section-flavors{
+    color: var(--color-brand-secondary);
+    display: flex;
+    align-items: center;
+    padding: 14px;
+    gap: 50px;
+}
+
+/* ---------- Menu ---------- */
+
+.section-menu{
+    background-color: var(--color-brand-secondary);
+}
+
+.menu h1{
+    color: var(--color-brand-primary);
+     width: 800px;
+    font-size: var(--font-size-h2);
+    padding: 18px;
+}
+
+.menu h1 span{
+    font-family: var();
+}
+
+.menu p{
+    color: var(--color-brand-primary);
+    width: 480px;
+    font-size: var(--font-size-body);
+    padding: 0px 0px 55px 0px;
+}
+
+.menu-content{
+    color: var(--color-brand-primary);
+    display: flex;
+    align-items: center;
+    padding: 14px;
+    gap: 20px;
+}
+
+.line-menu {
+    width: 65px;
+    height: 3px;
     background-color: var(--color-brand-primary);
 }
 
-/* ---------- Hero ---------- */
+.btn-menu{
+    background-color: var(--color-brand-primary);
+    padding: 15px;
+}
