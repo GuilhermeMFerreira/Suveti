@@ -1,103 +1,198 @@
+
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Suveti | Sorvetes Artesanais</title>
+
     <link rel="stylesheet" href="./src/assets/styles/style.css">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Judson:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    
+
+    <!-- Header -->
     <header>
-    <a href="#" class="logo"><img src="./src/assets/images/logo.svg" alt="Suveti"></a>
-    <div class="header-nav">
-        
-        <nav aria-label="Navegação-Principal">
-            <ul class="header-nav-list">
-                <li><a href="#"></a>Início</li>
-                <li><a href="#"></a>Cardápio</li>
-                <li><a href="#"></a>Benefícios</li>
-                <li><a href="#"></a>Contato</li>
-            </ul>
-        </nav>
-        
-    </div>
-    
-    <div>           
-        <form>
-            <button class="header-nav-btn">
-                    <img src="./src/assets/images/shop.svg" alt="">
-                    Meu Pedido
-                </button>
-            </form>
+        <a href="#" class="logo">
+            <img src="./src/assets/images/logo.svg" alt="Suveti">
+        </a>
+
+        <div class="header-nav">
+            <nav aria-label="Navegação principal">
+                <ul class="header-nav-list">
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#menu">Cardápio</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div>
+            <button class="header-nav-btn" type="button">
+                <img src="./src/assets/images/shop.svg" alt="">
+                Meu Pedido
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+        <div class="hero-content">
+
+            <div class="section-flavors">
+                <div class="line"></div>
+                <h3>SABORES QUE ENCANTAM</h3>
+                <div class="line"></div>
+            </div>
+
+            <h1>
+                Uma experiência
+                <span>gelada e <span class="highlight">inesquecível</span></span>
+            </h1>
+
+            <p>
+                Sorvetes artesanais, feitos com ingredientes selecionados
+                para adoçar os melhores momentos.
+            </p>
+
+            <button class="btn-primary" type="button">
+                Ver Cardápio →
+            </button>
 
         </div>
-</header>
+    </main>
 
-<main>
+    <!-- Menu -->
+    <section class="section-menu" id="menu">
 
-    <div class="">
-    <div class="section-flavors">
-        <div class="line"></div>
-        <h3>SABORES QUE ENCANTAM</h3>
-        <div class="line"></div>
-    </div>
+        <div class="menu">
 
-    <h1>
-        Uma experiência <span>gelada e <span>inesquecível</span></span>
-    </h1>
-    <p>
-        Sorvetes artesanais, feitos com ingredientes selecionadoes para adoçar osmelhores momentos.
-    </p>
-            <button class="btn-primary">
-                    Ver Cardápio →
-                </button>
-    </div>
-</main>
+            <div class="menu-stars">
+            <img src="./src/assets/images/Estrelas.svg" alt="">
+            </div>
+            <div class="menu-content">
+                <div class="line-menu"></div>
+                <h3>NOSSO CARDÁPIO</h3>
+                <div class="line-menu"></div>
+            </div>
 
-<section class="section-menu">
+            <h1>
+                Sabores que <span>encantam</span>
+            </h1>
 
-    <div class="menu">
-        <img src="src/assets/images/Estrelas.svg" alt="">
-    <div class="menu-content">
-        <div class="line-menu"></div>
-        <h3>NOSSO CARDÁPIO</h3>
-        <div class="line-menu"></div>
-    </div>
+            <p>
+                Uma seleção especial de sorvetes, gelatos e sobremesas artesanais.
+            </p>
 
-    <h1>
-        Sabores que <span>encantam</span>
-    </h1>
-    <p>
-        Uma seleção especial de suvetis, gelatos e sobremesas artesanais
-    </p>
-            <button class="btn-menu">
-                    <img src="src/assets/images/Todos.svg" alt="">
+            <!-- Categorias -->
+            <div class="btns-menu-container">
+
+                <button class="btn-menu" type="button">
+                    <img src="./src/assets/images/Todos.svg" alt="">
                     Todos
                 </button>
-            <button class="btn-menu">
-                    <img src="src/assets/images/Sorvetes.svg" alt="">
-                    Sorvete
+
+                <button class="btn-menu" type="button">
+                    <img src="./src/assets/images/Sorvetes.svg" alt="">
+                    Sorvetes
                 </button>
-            <button class="btn-menu">
-                    <img src="src/assets/images/Sobremesas.svg" alt="">
+
+                <button class="btn-menu" type="button">
+                    <img src="./src/assets/images/Sobremesas.svg" alt="">
                     Sobremesas
                 </button>
-            <button class="btn-menu">
-                    <img src="src/assets/images/Combos.svg" alt="">
+
+                <button class="btn-menu" type="button">
+                    <img src="./src/assets/images/Combos.svg" alt="">
                     Combos
                 </button>
-            <button class="btn-menu">
-                    <img src="src/assets/images/Gelatos.svg" alt="">
+
+                <button class="btn-menu" type="button">
+                    <img src="./src/assets/images/Gelatos.svg" alt="">
                     Gelatos
                 </button>
-    </div>
-    </div>
-</section>
+
+            </div>
+
+            <!-- Produtos -->
+            <div class="menu-card-container">
+
+                <article class="menu-card">
+
+                    <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                        <img src="./src/assets/images/favorite.svg" alt="">
+                    </button>
+
+                    <div class="menu-card-image">
+                        <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
+                    </div>
+
+                    <div class="menu-card-content">
+
+                        <div class="menu-card-title">
+                            <h3>Lindo Sundae Italiano</h3>
+                        </div>
+
+                        <div class="menu-card-description">
+                            <p>Intenso, cremoso e irresistível.</p>
+                        </div>
+
+                        <div class="price-and-info">
+                            <p class="menu-card-price">R$ 15,99</p>
+
+                            <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                i
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="menu-card">
+
+                    <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                        <img src="./src/assets/images/favorite.svg" alt="">
+                    </button>
+
+                    <div class="menu-card-image">
+                        <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
+                    </div>
+
+                    <div class="menu-card-content">
+
+                        <div class="menu-card-title">
+                            <h3>Lindo Sundae Italiano</h3>
+                        </div>
+
+                        <div class="menu-card-description">
+                            <p>Intenso, cremoso e irresistível.</p>
+                        </div>
+
+                        <div class="price-and-info">
+                            <p class="menu-card-price">R$ 15,99</p>
+
+                            <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                i
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
 
 </body>
 </html>
