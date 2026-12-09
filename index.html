@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -12,24 +11,26 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Judson:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Judson:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
     <!-- Header -->
     <header>
-        <a href="#" class="logo">
+        <a href="#" class="logo" id="inicio">
             <img src="./src/assets/images/logo.svg" alt="Suveti">
         </a>
 
         <div class="header-nav">
             <nav aria-label="Navegação principal">
                 <ul class="header-nav-list">
-                    <li><a href="#">Início</a></li>
+                    <li><a href="#main">Início</a></li>
                     <li><a href="#menu">Cardápio</a></li>
-                    <li><a href="#beneficios">Benefícios</a></li>
-                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#contact">Venha-Conhecer</a></li>
+                    <li><a href="#footer">Contato</a></li>
                 </ul>
             </nav>
         </div>
@@ -43,7 +44,7 @@
     </header>
 
     <!-- Hero -->
-    <main>
+    <main id="main">
         <div class="hero-content">
 
             <div class="section-flavors">
@@ -72,256 +73,255 @@
     <!-- Menu -->
     <section class="section-menu" id="menu">
 
-        <div class="menu">
-
-            <div class="menu-stars">
-            <img src="./src/assets/images/Estrelas.svg" alt="">
-            </div>
-            <div class="menu-content">
-                <div class="line-menu"></div>
-                <h3>NOSSO CARDÁPIO</h3>
-                <div class="line-menu"></div>
-            </div>
-
-            <h1>
-                Sabores que <span>encantam</span>
-            </h1>
-
-            <p>
-                Uma seleção especial de sorvetes, gelatos e sobremesas artesanais.
-            </p>
-
-            <!-- Categorias -->
-            <div class="btns-menu-container">
-
-                <button class="btn-menu" type="button">
-                    <img src="./src/assets/images/Todos.svg" alt="">
-                    Todos
-                </button>
-
-                <button class="btn-menu" type="button">
-                    <img src="./src/assets/images/Sorvetes.svg" alt="">
-                    Sorvetes
-                </button>
-
-                <button class="btn-menu" type="button">
-                    <img src="./src/assets/images/Sobremesas.svg" alt="">
-                    Sobremesas
-                </button>
-
-                <button class="btn-menu" type="button">
-                    <img src="./src/assets/images/Combos.svg" alt="">
-                    Combos
-                </button>
-
-                <button class="btn-menu" type="button">
-                    <img src="./src/assets/images/Gelatos.svg" alt="">
-                    Gelatos
-                </button>
-
-            </div>
-
-            <!-- Produtos -->
-            <div class="menu-products-and-decoration">
-                <div class="menu-card-container">
-                    <div class="menu-card">
-                        <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
-                            <img src="./src/assets/images/favorite.svg" alt="">
-                        </button>
-                        <div class="menu-card-image">
-                            <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
-                        </div>
-                        <div class="menu-card-content">
-                            <div class="menu-card-title">
-                                <h3>| Lindo Sundae Italiano</h3>
+        <div class="menu-content">
+            <div class="menu">
+                <div class="menu-stars">
+                    <img src="./src/assets/images/Estrelas.svg" alt="">
+                </div>
+                <div class="our-menu">
+                    <div class="line-menu"></div>
+                    <h3>NOSSO CARDÁPIO</h3>
+                    <div class="line-menu"></div>
+                </div>
+                <h1>
+                    Sabores que <span>encantam</span>
+                </h1>
+                <p>
+                    Uma seleção especial de sorvetes, gelatos e sobremesas artesanais.
+                </p>
+                <!-- Categorias -->
+                <div class="btns-menu-container">
+                    <button class="btn-menu" type="button">
+                        <img src="./src/assets/images/Todos.svg" alt="">
+                        Todos
+                    </button>
+                    <button class="btn-menu" type="button">
+                        <img src="./src/assets/images/Sorvetes.svg" alt="">
+                        Sorvetes
+                    </button>
+                    <button class="btn-menu" type="button">
+                        <img src="./src/assets/images/Sobremesas.svg" alt="">
+                        Sobremesas
+                    </button>
+                    <button class="btn-menu" type="button">
+                        <img src="./src/assets/images/Combos.svg" alt="">
+                        Combos
+                    </button>
+                    <button class="btn-menu" type="button">
+                        <img src="./src/assets/images/Gelatos.svg" alt="">
+                        Gelatos
+                    </button>
+                </div>
+                <!-- Produtos -->
+                <div class="menu-products-and-decoration">
+                    <div class="menu-card-container">
+                        <div class="menu-card">
+                            <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                                <img src="./src/assets/images/favorite.svg" alt="">
+                            </button>
+                            <div class="menu-card-image">
+                                <img class="menu-card-product" src="./src/assets/images/sunday.svg"
+                                    alt="Sundae de sorvete">
                             </div>
-                            <div class="menu-card-description">
-                                <p>Intenso, cremoso e irresistível.</p>
-                            </div>
-                            <div class="price-and-info">
-                                <p class="menu-card-price">R$ 15,99</p>
-                                <button class="menu-card-info" type="button" aria-label="Mais informações">
-                                    i
-                                </button>
+                            <div class="menu-card-content">
+                                <div class="menu-card-title">
+                                    <h3>| Lindo Sundae Italiano</h3>
+                                </div>
+                                <div class="menu-card-description">
+                                    <p>Intenso, cremoso e irresistível.</p>
+                                </div>
+                                <div class="price-and-info">
+                                    <p class="menu-card-price">R$ 15,99</p>
+                                    <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                        i
+                                    </button>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="menu-card">
-                        <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
-                            <img src="./src/assets/images/favorite.svg" alt="">
-                        </button>
-                        <div class="menu-card-image">
-                            <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
-                        </div>
-                        <div class="menu-card-content">
-                            <div class="menu-card-title">
-                                <h3>| Lindo Sundae Italiano</h3>
+                        <div class="menu-card">
+                            <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                                <img src="./src/assets/images/favorite.svg" alt="">
+                            </button>
+                            <div class="menu-card-image">
+                                <img class="menu-card-product" src="./src/assets/images/sunday.svg"
+                                    alt="Sundae de sorvete">
                             </div>
-                            <div class="menu-card-description">
-                                <p>Intenso, cremoso e irresistível.</p>
-                            </div>
-                            <div class="price-and-info">
-                                <p class="menu-card-price">R$ 15,99</p>
-                                <button class="menu-card-info" type="button" aria-label="Mais informações">
-                                    i
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="menu-card">
-                        <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
-                            <img src="./src/assets/images/favorite.svg" alt="">
-                        </button>
-                        <div class="menu-card-image">
-                            <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
-                        </div>
-                        <div class="menu-card-content">
-                            <div class="menu-card-title">
-                                <h3>| Lindo Sundae Italiano</h3>
-                            </div>
-                            <div class="menu-card-description">
-                                <p>Intenso, cremoso e irresistível.</p>
-                            </div>
-                            <div class="price-and-info">
-                                <p class="menu-card-price">R$ 15,99</p>
-                                <button class="menu-card-info" type="button" aria-label="Mais informações">
-                                    i
-                                </button>
+                            <div class="menu-card-content">
+                                <div class="menu-card-title">
+                                    <h3>| Lindo Sundae Italiano</h3>
+                                </div>
+                                <div class="menu-card-description">
+                                    <p>Intenso, cremoso e irresistível.</p>
+                                </div>
+                                <div class="price-and-info">
+                                    <p class="menu-card-price">R$ 15,99</p>
+                                    <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                        i
+                                    </button>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="menu-card">
-                        <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
-                            <img src="./src/assets/images/favorite.svg" alt="">
-                        </button>
-                        <div class="menu-card-image">
-                            <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
-                        </div>
-                        <div class="menu-card-content">
-                            <div class="menu-card-title">
-                                <h3>| Lindo Sundae Italiano</h3>
+                        <div class="menu-card">
+                            <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                                <img src="./src/assets/images/favorite.svg" alt="">
+                            </button>
+                            <div class="menu-card-image">
+                                <img class="menu-card-product" src="./src/assets/images/sunday.svg"
+                                    alt="Sundae de sorvete">
                             </div>
-                            <div class="menu-card-description">
-                                <p>Intenso, cremoso e irresistível.</p>
-                            </div>
-                            <div class="price-and-info">
-                                <p class="menu-card-price">R$ 15,99</p>
-                                <button class="menu-card-info" type="button" aria-label="Mais informações">
-                                    i
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="menu-card">
-                        <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
-                            <img src="./src/assets/images/favorite.svg" alt="">
-                        </button>
-                        <div class="menu-card-image">
-                            <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
-                        </div>
-                        <div class="menu-card-content">
-                            <div class="menu-card-title">
-                                <h3>| Lindo Sundae Italiano</h3>
-                            </div>
-                            <div class="menu-card-description">
-                                <p>Intenso, cremoso e irresistível.</p>
-                            </div>
-                            <div class="price-and-info">
-                                <p class="menu-card-price">R$ 15,99</p>
-                                <button class="menu-card-info" type="button" aria-label="Mais informações">
-                                    i
-                                </button>
+                            <div class="menu-card-content">
+                                <div class="menu-card-title">
+                                    <h3>| Lindo Sundae Italiano</h3>
+                                </div>
+                                <div class="menu-card-description">
+                                    <p>Intenso, cremoso e irresistível.</p>
+                                </div>
+                                <div class="price-and-info">
+                                    <p class="menu-card-price">R$ 15,99</p>
+                                    <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                        i
+                                    </button>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="menu-card">
-                        <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
-                            <img src="./src/assets/images/favorite.svg" alt="">
-                        </button>
-                        <div class="menu-card-image">
-                            <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
-                        </div>
-                        <div class="menu-card-content">
-                            <div class="menu-card-title">
-                                <h3>| Lindo Sundae Italiano</h3>
+                        <div class="menu-card">
+                            <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                                <img src="./src/assets/images/favorite.svg" alt="">
+                            </button>
+                            <div class="menu-card-image">
+                                <img class="menu-card-product" src="./src/assets/images/sunday.svg"
+                                    alt="Sundae de sorvete">
                             </div>
-                            <div class="menu-card-description">
-                                <p>Intenso, cremoso e irresistível.</p>
-                            </div>
-                            <div class="price-and-info">
-                                <p class="menu-card-price">R$ 15,99</p>
-                                <button class="menu-card-info" type="button" aria-label="Mais informações">
-                                    i
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="menu-card">
-                        <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
-                            <img src="./src/assets/images/favorite.svg" alt="">
-                        </button>
-                        <div class="menu-card-image">
-                            <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
-                        </div>
-                        <div class="menu-card-content">
-                            <div class="menu-card-title">
-                                <h3>| Lindo Sundae Italiano</h3>
-                            </div>
-                            <div class="menu-card-description">
-                                <p>Intenso, cremoso e irresistível.</p>
-                            </div>
-                            <div class="price-and-info">
-                                <p class="menu-card-price">R$ 15,99</p>
-                                <button class="menu-card-info" type="button" aria-label="Mais informações">
-                                    i
-                                </button>
+                            <div class="menu-card-content">
+                                <div class="menu-card-title">
+                                    <h3>| Lindo Sundae Italiano</h3>
+                                </div>
+                                <div class="menu-card-description">
+                                    <p>Intenso, cremoso e irresistível.</p>
+                                </div>
+                                <div class="price-and-info">
+                                    <p class="menu-card-price">R$ 15,99</p>
+                                    <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                        i
+                                    </button>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="menu-card">
-                        <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
-                            <img src="./src/assets/images/favorite.svg" alt="">
-                        </button>
-                        <div class="menu-card-image">
-                            <img class="menu-card-product" src="./src/assets/images/sunday.svg" alt="Sundae de sorvete">
+                        <div class="menu-card">
+                            <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                                <img src="./src/assets/images/favorite.svg" alt="">
+                            </button>
+                            <div class="menu-card-image">
+                                <img class="menu-card-product" src="./src/assets/images/sunday.svg"
+                                    alt="Sundae de sorvete">
+                            </div>
+                            <div class="menu-card-content">
+                                <div class="menu-card-title">
+                                    <h3>| Lindo Sundae Italiano</h3>
+                                </div>
+                                <div class="menu-card-description">
+                                    <p>Intenso, cremoso e irresistível.</p>
+                                </div>
+                                <div class="price-and-info">
+                                    <p class="menu-card-price">R$ 15,99</p>
+                                    <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                        i
+                                    </button>
+                                </div>
+                            </div>
                         </div>
-                        <div class="menu-card-content">
-                            <div class="menu-card-title">
-                                <h3>| Lindo Sundae Italiano</h3>
+                        <div class="menu-card">
+                            <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                                <img src="./src/assets/images/favorite.svg" alt="">
+                            </button>
+                            <div class="menu-card-image">
+                                <img class="menu-card-product" src="./src/assets/images/sunday.svg"
+                                    alt="Sundae de sorvete">
                             </div>
-                            <div class="menu-card-description">
-                                <p>Intenso, cremoso e irresistível.</p>
+                            <div class="menu-card-content">
+                                <div class="menu-card-title">
+                                    <h3>| Lindo Sundae Italiano</h3>
+                                </div>
+                                <div class="menu-card-description">
+                                    <p>Intenso, cremoso e irresistível.</p>
+                                </div>
+                                <div class="price-and-info">
+                                    <p class="menu-card-price">R$ 15,99</p>
+                                    <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                        i
+                                    </button>
+                                </div>
                             </div>
-                            <div class="price-and-info">
-                                <p class="menu-card-price">R$ 15,99</p>
-                                <button class="menu-card-info" type="button" aria-label="Mais informações">
-                                    i
-                                </button>
+                        </div>
+                        <div class="menu-card">
+                            <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                                <img src="./src/assets/images/favorite.svg" alt="">
+                            </button>
+                            <div class="menu-card-image">
+                                <img class="menu-card-product" src="./src/assets/images/sunday.svg"
+                                    alt="Sundae de sorvete">
+                            </div>
+                            <div class="menu-card-content">
+                                <div class="menu-card-title">
+                                    <h3>| Lindo Sundae Italiano</h3>
+                                </div>
+                                <div class="menu-card-description">
+                                    <p>Intenso, cremoso e irresistível.</p>
+                                </div>
+                                <div class="price-and-info">
+                                    <p class="menu-card-price">R$ 15,99</p>
+                                    <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                        i
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <button class="menu-card-favorite" type="button" aria-label="Favoritar produto">
+                                <img src="./src/assets/images/favorite.svg" alt="">
+                            </button>
+                            <div class="menu-card-image">
+                                <img class="menu-card-product" src="./src/assets/images/sunday.svg"
+                                    alt="Sundae de sorvete">
+                            </div>
+                            <div class="menu-card-content">
+                                <div class="menu-card-title">
+                                    <h3>| Lindo Sundae Italiano</h3>
+                                </div>
+                                <div class="menu-card-description">
+                                    <p>Intenso, cremoso e irresistível.</p>
+                                </div>
+                                <div class="price-and-info">
+                                    <p class="menu-card-price">R$ 15,99</p>
+                                    <button class="menu-card-info" type="button" aria-label="Mais informações">
+                                        i
+                                    </button>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="menu-decoration">
-                    <img src="src/assets/images/menu-decoration.svg" alt="">
-                    </div>
             </div>
-
+            <div class="menu-decoration">
+                <img src="src/assets/images/menu-decoration.svg" alt="">
+            </div>
         </div>
 
     </section>
 
-    <section class="contact-me">
+    <section class="contact-me" id="contact">
 
         <img class="contact-me-ice-cream-shop" src="src/assets/images/ice-cream-shop.svg" alt="ice-cream-shop">
 
         <div class="contact-me-container">
             <div class="contact-me-title-and-description">
                 <h2>Conheça nossa suveteria</h2>
-                <p>Um espaço feito para criar memórias doces. Venha nos visitar e saborear nossos sorvetes artesanais, preparados diariamente com os melhores ingredientes e muito carinho para você e sua familia.</p>
+                <p>Um espaço feito para criar memórias doces. Venha nos visitar e saborear nossos sorvetes artesanais,
+                    preparados diariamente com os melhores ingredientes e muito carinho para você e sua familia.</p>
             </div>
             <div class="contact-me-btn">
-                    <button class="contact-me-btn-primary">Saiba Mais →</button>
-                    <button class="contact-me-btn-secondary">Como Chegar →</button>
+                <button class="contact-me-btn-primary">Saiba Mais →</button>
+                <button class="contact-me-btn-secondary">Como Chegar →</button>
             </div>
         </div>
 
@@ -329,7 +329,52 @@
 
     <footer>
 
+        <div class="footer-section" id="footer">
+            <div class="footer-content">
+                <div class="footer-container">
+                    <img src="src/assets/images/logo.svg" alt="">
+                    <p>Sorvetes artesenais, feitos com igredientes selecionados para adoçar os melhores momentos.</p>
+                    <div class="icon-social">
+                        <img src="src/assets/images/whatsapp.svg" alt="">
+                        <img src="src/assets/images/instagram.svg" alt="">
+                        <img src="src/assets/images/facebook.svg" alt="">
+                    </div>
+                </div>
+                <div class="footer-browse">
+                    <h2>| Navegue</h2>
+                    <a href="#main">Inicio</a>
+                    <a href="#menu">Cardápio</a>
+                    <a href="#contact">Venha-Conhecer</a>
+                </div>
+                <div class="footer-menu">
+                    <h2>| Cardápio</h2>
+                    <a href="#menu">Sorvetes</a>
+                    <a href="#menu">Sobremesas</a>
+                    <a href="#menu">Combos</a>
+                    <a href="#menu">Gelatos</a>
+                </div>
+                <div class="footer-talk-to-us">
+                    <h2>| Fale com a gente</h2>
+                    <div>
+                        <img src="src/assets/images/map.svg" alt="">
+                        <p>Rua das Flores, 123 Centro</p>
+                    </div>
+                    <div>
+                        <img src="src/assets/images/relogio.svg" alt="">
+                        <p>Todos os dias, das 11h às 22h</p>
+                    </div>
+                    <div>
+                        <img src="src/assets/images/telefone.svg" alt="">
+                        <p>(11) 99999-9999</p>
+                    </div>
+                    <button class="footer-btn">Fazer meu pedido</button>
+                </div>
+            </div>
+            <img class="menu-decoration-footer" src="src/assets/images/menu-decoration.svg" alt="">
+        </div>
+
     </footer>
 
 </body>
+
 </html>
