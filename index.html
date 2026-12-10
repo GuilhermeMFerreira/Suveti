@@ -7,6 +7,7 @@
     <title>Suveti | Sorvetes Artesanais</title>
 
     <link rel="stylesheet" href="./src/assets/styles/style.css">
+    <script type="module" src="/src/assets/js/header.js"></script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,29 +20,35 @@
 <body>
 
     <!-- Header -->
-    <header>
-        <a href="#" class="logo" id="inicio">
-            <img src="./src/assets/images/logo.svg" alt="Suveti">
-        </a>
+    <div class="header-container">
 
-        <div class="header-nav">
-            <nav aria-label="Navegação principal">
-                <ul class="header-nav-list">
-                    <li><a href="#main">Início</a></li>
-                    <li><a href="#menu">Cardápio</a></li>
-                    <li><a href="#contact">Venha-Conhecer</a></li>
-                    <li><a href="#footer">Contato</a></li>
-                </ul>
-            </nav>
+        <div class="header-toldo">
+        <img src="src/assets/images/toldo-suveteria.svg" alt="Toldo da Suveti">
         </div>
 
-        <div>
-            <button class="header-nav-btn" type="button">
-                <img src="./src/assets/images/shop.svg" alt="">
-                Meu Pedido
-            </button>
-        </div>
-    </header>
+        <header class="header">
+        
+                <a href="#inicio" class="logo" id="inicio">
+                    <img src="./src/assets/images/logo.svg" alt="Suveti">
+                </a>
+                <div class="header-nav">
+                    <nav aria-label="Navegação principal">
+                        <ul class="header-nav-list">
+                            <li><a href="#main">Início</a></li>
+                            <li><a href="#menu">Cardápio</a></li>
+                            <li><a href="#contact">Venha-Conhecer</a></li>
+                            <li><a href="#footer">Contato</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div>
+                    <button class="header-nav-btn" type="button">
+                        <img src="./src/assets/images/shop.svg" alt="">
+                        Meu Pedido
+                    </button>
+                </div>
+        </header>
+    </div>
 
     <!-- Hero -->
     <main id="main">
